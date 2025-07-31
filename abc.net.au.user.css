@@ -1,0 +1,15 @@
+/* ==UserStyle==
+@name         abc.net.au style tweaks
+@version      20250731.08.49
+@namespace    https://jvdl.dev
+@description  abc.net.au style tweaks to improve usability
+@homepage     https://github.com/jvdl/user-scripts
+@author       John van der Loo <john@jvdl.dev>
+@license      MIT
+==/UserStyle== */
+
+@-moz-document url-prefix("https://www.abc.net.au/") {
+  [data-component="MastheadBrand"] [class^="MastheadBrand_mastheadRow__"] {
+    justify-content: center;
+  }
+}
